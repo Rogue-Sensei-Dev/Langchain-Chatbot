@@ -1,0 +1,8 @@
+Langchain
+langchain_core
+langchain_community
+huggingface
+huggingface_hub
+dotenv
+langchain-google-genai
+streamlit
